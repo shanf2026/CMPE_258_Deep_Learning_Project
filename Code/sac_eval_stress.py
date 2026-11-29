@@ -1,3 +1,4 @@
+import time
 import argparse
 import csv
 import os
@@ -102,13 +103,28 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    run_name = f"eval_{args.env_id}_delay{args.delay}_drop{int(args.drop_prob * 100)}"
+    run_name = (
+        f"eval_{args.env_id}_delay{args.delay}"
+        f"_drop{int(args.drop_prob * 100)}_{int(time.time())}"
+    )
     envs = gym.vector.SyncVectorEnv(
         [make_eval_env(args.env_id, args.delay, args.drop_prob, args.capture_video, run_name)]
     )
 
     actor = Actor(envs).to(device)
-    actor.load_state_dict(torch.load(args.model_path, map_location=device))
+
+    checkpoint = torch.load(
+        args.model_path,
+        map_location=device,
+        weights_only=True,
+    )
+
+    # Compatibility with older SAC checkpoints
+    if "fc2.weight" in checkpoint:
+        checkpoint["fc_logits.weight"] = checkpoint.pop("fc2.weight")
+        checkpoint["fc_logits.bias"] = checkpoint.pop("fc2.bias")
+
+    actor.load_state_dict(checkpoint)
     actor.eval()
 
     obs, _ = envs.reset()
@@ -117,7 +133,7 @@ if __name__ == "__main__":
 
     while len(returns) < args.episodes:
         with torch.no_grad():
-            action, _, _, _ = actor.get_action(
+            action, _, _ = actor.get_action(
                 torch.as_tensor(obs, device=device).float()
             )
         obs, _, _, _, infos = envs.step(action.cpu().numpy())
