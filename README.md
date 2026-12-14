@@ -27,9 +27,9 @@ The primary outcome is mean episodic score. The repository also records score va
 ├── Code/
 │   ├── cleanrl/                         # PPO, DQN, and SAC implementations
 │   ├── cleanrl_utils/                   # Atari wrappers and utilities
-│   ├── ppo_eval_stress.py               # PPO checkpoint stress evaluation
-│   ├── dqn_eval_stress.py               # DQN checkpoint stress evaluation
-│   ├── sac_eval_stress.py               # SAC checkpoint stress evaluation
+│   ├── ppo_eval_stress.py               # PPO stress evaluation
+│   ├── dqn_eval_stress.py               # DQN stress evaluation
+│   ├── sac_eval_stress.py               # SAC stress evaluation
 │   ├── ppo_stress_results.csv           # Committed PPO evaluation summaries
 │   ├── dqn_stress_results.csv           # Committed DQN evaluation summaries
 │   ├── sac_stress_results.csv           # Committed SAC evaluation summaries
@@ -40,7 +40,7 @@ The primary outcome is mean episodic score. The repository also records score va
 │   ├── dreamer.py                       # DreamerV3 agent
 │   ├── envs/                            # Atari and other environment adapters
 │   ├── runs/                            # Training/evaluation helper scripts
-│   ├── logdir/                           # Metrics, summaries, checkpoints, and charts
+│   ├── logdir/                           # Metrics, summaries, and charts
 │   ├── configs/                          # Hydra configuration files
 │   └── pyproject.toml                    # DreamerV3 environment and dependencies
 ├── README.md
@@ -105,7 +105,7 @@ Run commands from the `Code` directory. All scripts use CleanRL's single-file st
 
 ### PPO
 
-Clean PPO training with checkpoint saving:
+Clean PPO training:
 
 ```bash
 uv run python cleanrl/ppo_atari_save_model.py \
@@ -144,11 +144,11 @@ uv run python cleanrl/dqn_atari_save_model.py \
   --capture-video
 ```
 
-The checkpoint is written below the generated `runs/<run_name>/` directory. The exact filename is printed at the end of training and should be passed to `dqn_eval_stress.py`.
+The results is written below the generated `runs/<run_name>/` directory. The exact filename is printed at the end of training and should be passed to `dqn_eval_stress.py`.
 
 ### SAC
 
-Clean SAC training with checkpoint saving:
+Clean SAC training:
 
 ```bash
 uv run python cleanrl/sac_atari_save_model.py \
@@ -172,7 +172,7 @@ uv run python cleanrl/sac_atari_stress.py \
 
 The disturbance-aware SAC script saves the actor under its run directory, typically as `runs/<run_name>/sac_atari.pt`.
 
-## Evaluating saved model checkpoints
+## Evaluating saved model results
 
 All three CleanRL evaluation scripts use the same stress parameters:
 
@@ -225,7 +225,7 @@ To reproduce a stress grid, run the same command repeatedly while changing `--de
 
 ### Inference
 
-Inference is performed by the evaluation scripts: they load a saved `state_dict`, run the policy without gradient updates, and report episode scores. To run a single checkpoint without disturbances, use `--delay 0 --drop-prob 0.0`; to test temporal robustness, change those two flags. The model architecture and environment must match the checkpoint used during training.
+Inference is performed by the evaluation scripts: they load a saved `state_dict`, run the policy without gradient updates, and report episode scores. To run a single result without disturbances, use `--delay 0 --drop-prob 0.0`; to test temporal robustness, change those two flags. The model architecture and environment must match the result used during training.
 
 ## Training and evaluating DreamerV3
 
@@ -278,11 +278,11 @@ uv run python runs/breakout_corruption.py \
   --only baseline
 ```
 
-The runner writes logs and checkpoints below `logdir/<experiment>`. It also creates `summary.md` and `summary.json` containing training time, resource measurements, final evaluation score, and best evaluation score.
+The runner writes logs and results below `logdir/<experiment>`. It also creates `summary.md` and `summary.json` containing training time, resource measurements, final evaluation score, and best evaluation score.
 
 ### DreamerV3 corruption evaluation
 
-The evaluator reads saved run configurations and checkpoints, then evaluates the same trained models across a list of corruption cases. The default `--root` and `--cases` values can be overridden when evaluating the tracked Breakout or Space Invaders logs.
+The evaluator reads saved run configurations and results, then evaluates the same trained models across a list of corruption cases. The default `--root` and `--cases` values can be overridden when evaluating the tracked Breakout or Space Invaders logs.
 
 ```bash
 uv run python runs/eval_corruption.py \
@@ -344,18 +344,18 @@ Use this table as the reproducibility map in the paper. Replace the `Fig./Table 
 
 | Paper item | Reported result | Reproduction path | Output |
 |---|---|---|---|
-| Fig./Table ... | PPO clean and stress scores | `Code/ppo_eval_stress.py` with a PPO checkpoint | `Code/ppo_stress_results.csv` |
-| Fig./Table ... | DQN clean and stress scores | `Code/dqn_eval_stress.py` with a DQN checkpoint | `Code/dqn_stress_results.csv` |
-| Fig./Table ... | SAC clean and stress scores | `Code/sac_eval_stress.py` with a SAC actor checkpoint | `Code/sac_stress_results.csv` |
+| Fig./Table ... | PPO clean and stress scores | `Code/ppo_eval_stress.py` with a PPO result | `Code/ppo_stress_results.csv` |
+| Fig./Table ... | DQN clean and stress scores | `Code/dqn_eval_stress.py` with a DQN result | `Code/dqn_stress_results.csv` |
+| Fig./Table ... | SAC clean and stress scores | `Code/sac_eval_stress.py` with a SAC actor result | `Code/sac_stress_results.csv` |
 | Fig./Table ... | PPO training curves | `Code/cleanrl/ppo_atari_save_model.py` or `ppo_atari_delay_drop_prob.py` | `Code/runs/<run_name>/events.out.tfevents.*` |
 | Fig./Table ... | DQN training curves | `Code/cleanrl/dqn_atari_save_model.py` | `Code/runs/<run_name>/events.out.tfevents.*` |
 | Fig./Table ... | SAC training curves | `Code/cleanrl/sac_atari_save_model.py` or `sac_atari_stress.py` | `Code/runs/<run_name>/events.out.tfevents.*` |
 | Fig./Table ... | DreamerV3 Breakout corruption results | `r2dreamer_github/runs/breakout_corruption.py` and `runs/eval_corruption.py` | `r2dreamer_github/logdir/breakout_corruption/summary.md` and `eval_test_cases/results.md` |
 | Fig./Table ... | DreamerV3 Space Invaders corruption results | `r2dreamer_github/runs/breakout_corruption.py --task atari_space_invaders` and `runs/eval_corruption.py` | `r2dreamer_github/logdir/spaceinvaders_corruption/summary.md` and `eval_test_cases/results.md` |
 
-The repository's tracked `logdir/` summaries and figures are the already-generated artifacts used for the project discussion. Re-running the commands may produce different scores because Atari evaluation is stochastic and depends on seed, package versions, device, and checkpoint availability.
+The repository's tracked `logdir/` summaries and figures are the already-generated artifacts used for the project discussion. Re-running the commands may produce different scores because Atari evaluation is stochastic and depends on seed, package versions, device, and result availability.
 
-The CSV and Markdown result files are summaries, not raw trajectories. For a new run, record the commit hash, seed, environment ID, checkpoint path, training disturbance, evaluation disturbance, episode count, and hardware details alongside the generated output.
+The CSV and Markdown result files are summaries, not raw trajectories. For a new run, record the commit hash, seed, environment ID, result path, training disturbance, evaluation disturbance, episode count, and hardware details alongside the generated output.
 
 ## Reproducibility checklist
 
@@ -363,7 +363,7 @@ Before reporting a new result, verify:
 
 - The correct Python environment is active: Python 3.8–3.10 for CleanRL or Python 3.11 for DreamerV3.
 - The Atari environment ID is exactly `BreakoutNoFrameskip-v4` or `SpaceInvadersNoFrameskip-v4`.
-- The checkpoint architecture matches the evaluator being used.
+- The result of the architecture matches the evaluator being used.
 - The preprocessing and frame-skip wrappers have not been changed.
 - `--episodes` is recorded; the committed CleanRL stress summaries use 10 episodes.
 - Delay and frame-drop settings are recorded separately for training and evaluation.
