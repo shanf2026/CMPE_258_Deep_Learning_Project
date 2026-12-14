@@ -6,11 +6,10 @@
 * **Katriel Chiu**
 
 ### 📝 Abstract
-This project introduces **Arcade Stress Benchmark**, an open-source diagnostic evaluation framework designed to stress test and analyze three distinct architectural AI model classes across classic Atari environments (such as *Montezuma’s Revenge, Space Invaders, Ms. Pac-Man, and Asteroids*):
+This project introduces **Arcade Stress Benchmark**, an open-source diagnostic evaluation framework designed to stress test and analyze distinct architectural AI model classes across classic Atari environments (such as *Breakout, and Space Invaders*):
 
-* **Deep Reinforcement Learning:** Agent57, Rainbow
+* **Deep Reinforcement Learning:** PPO, DQN, SAC
 * **World Models:** DreamerV3
-* **Vision Large Language Models (VLLMs):** GPT-4, Claude
 
 The framework evaluates model robustness using three primary performance lenses:
 * **In-Game Performance:** The total score achieved by the agent within the environment.
