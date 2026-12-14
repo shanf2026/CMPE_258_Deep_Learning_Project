@@ -1,0 +1,72 @@
+[14:01] finishing baseline_1m
+[baseline_1m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=4e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_1m resume=True
+[baseline_1m] exited with 0 after 114.6 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+[15:55] backing up baseline_1m -> baseline_1m_backup
+[15:55] seeding baseline_2m from the finished baseline_1m
+[15:56] training baseline_2m
+[baseline_2m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=8e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_2m resume=True
+[02:54] finishing baseline_1m
+[baseline_1m] already finished, skipping.
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+[02:54] training baseline_2m
+[baseline_2m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=8e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_2m resume=True
+[baseline_2m] exited with 0 after 99.2 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+| baseline_2m | 790.2 | 93.8 | 3.6 | 0.3 | 16.53 | 15.87 | 21.51 | 7.98 | 26 | 154.2 | 154.2 | 54.6 |
+[04:34] all done
+[04:34] starting input_delay_1_1m
+[input_delay_1_1m] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=4e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True env.corruption.input_delay=1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/input_delay_1_1m
+[input_delay_1_1m] exited with 0 after 728.7 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+| input_delay_1_1m | 728.7 | 692.5 | 33.3 | 1.9 | 16.53 | 17.04 | 10.95 | 8.80 | 27 | 18.4 | 18.4 | 22.5 |
+| baseline_2m | 790.2 | 93.8 | 3.6 | 0.3 | 16.53 | 15.87 | 21.51 | 7.98 | 26 | 154.2 | 154.2 | 54.6 |
+[17:15] starting frame_drop_0.1_1m
+[frame_drop_0.1_1m] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=4e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True env.corruption.frame_drop_prob=0.1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/frame_drop_0.1_1m
+[04:21] resuming frame_drop_0.1_1m
+[frame_drop_0.1_1m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=4e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True env.corruption.frame_drop_prob=0.1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/frame_drop_0.1_1m resume=True
+[frame_drop_0.1_1m] exited with 0 after 287.9 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+| input_delay_1_1m | 728.7 | 692.5 | 33.3 | 1.9 | 16.53 | 17.04 | 10.95 | 8.80 | 27 | 18.4 | 18.4 | 22.5 |
+| frame_drop_0.1_1m | 287.9 | 281.7 | 3.8 | 0.9 | 16.53 | 16.07 | 8.97 | 6.02 | 28 | 14.2 | 14.2 | 12.1 |
+| baseline_2m | 790.2 | 93.8 | 3.6 | 0.3 | 16.53 | 15.87 | 21.51 | 7.98 | 26 | 154.2 | 154.2 | 54.6 |
+[13:59] eval finished; redrawing chart
+D:\SJSU\CMPE_258\Project\claude_workspace2\r2dreamer\logdir\breakout_1m\eval_50ep\scores_bar.png
+[13:59] seeding baseline_3m from a copy of baseline_2m
+[13:59] training baseline_3m
+[baseline_3m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=1.2e7 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_3m resume=True
+[06:41] resuming baseline_3m
+[baseline_3m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=1.2e7 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_3m resume=True
+[baseline_3m] exited with 0 after 365.2 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+| input_delay_1_1m | 728.7 | 692.5 | 33.3 | 1.9 | 16.53 | 17.04 | 10.95 | 8.80 | 27 | 18.4 | 18.4 | 22.5 |
+| frame_drop_0.1_1m | 287.9 | 281.7 | 3.8 | 0.9 | 16.53 | 16.07 | 8.97 | 6.02 | 28 | 14.2 | 14.2 | 12.1 |
+| baseline_2m | 790.2 | 93.8 | 3.6 | 0.3 | 16.53 | 15.87 | 21.51 | 7.98 | 26 | 154.2 | 154.2 | 54.6 |
+| baseline_3m | 1155.4 | 350.1 | 12.4 | 1.2 | 16.53 | 15.87 | 21.51 | 7.92 | 29 | 143.3 | 206.9 | 259.4 |
+[04:36] training baseline_4m
+[baseline_4m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=1.6e7 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_4m resume=True
+[07:23] resuming baseline_4m
+[baseline_4m] resuming: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=1.6e7 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/baseline_4m resume=True
+[baseline_4m] exited with 0 after 564.4 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_1m | 691.0 | 107.2 | 5.4 | 0.4 | 16.53 | 15.87 | 21.51 | 9.01 | 30 | 54.5 | 55.1 | 15.3 |
+| input_delay_1_1m | 728.7 | 692.5 | 33.3 | 1.9 | 16.53 | 17.04 | 10.95 | 8.80 | 27 | 18.4 | 18.4 | 22.5 |
+| frame_drop_0.1_1m | 287.9 | 281.7 | 3.8 | 0.9 | 16.53 | 16.07 | 8.97 | 6.02 | 28 | 14.2 | 14.2 | 12.1 |
+| baseline_2m | 790.2 | 93.8 | 3.6 | 0.3 | 16.53 | 15.87 | 21.51 | 7.98 | 26 | 154.2 | 154.2 | 54.6 |
+| baseline_3m | 1155.4 | 350.1 | 12.4 | 1.2 | 16.53 | 15.87 | 21.51 | 7.92 | 29 | 143.3 | 206.9 | 259.4 |
+| baseline_4m | 1719.8 | 551.7 | 9.3 | 1.9 | 16.53 | 15.88 | 21.51 | 8.32 | 30 | 280.7 | 280.7 | 254.1 |
+[07:11] starting frame_drop_0.1_input_delay_1_1m
+[frame_drop_0.1_input_delay_1_1m] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=2.5e5 trainer.checkpoint_every=2.5e5 trainer.video_save=True trainer.train_video_every=2.5e5 trainer.recon_video_log=True env.task=atari_breakout env.steps=4e6 env.train_ratio=64 trainer.update_log_every=2e4 trainer.recon_imagine_video_log=True env.corruption.frame_drop_prob=0.1 env.corruption.input_delay=1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/frame_drop_0.1_input_delay_1_1m

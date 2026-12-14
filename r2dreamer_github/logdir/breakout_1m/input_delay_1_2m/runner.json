@@ -1,0 +1,2 @@
+{"exit_code": 0, "wall_min_this_session": 728.7442681233089, "idle_gpu_used_mib": 1462.0, "peak_ram_gb_sampled": 10.95, "mean_ram_gb_sampled": 8.798968590635244, "peak_gpu_used_mib": 18911.0, "mean_gpu_util_pct": 27.09619842373667}
+{"exit_code": 0, "wall_min_this_session": 198.45763552586237, "idle_gpu_used_mib": 2330.0, "peak_ram_gb_sampled": 10.83, "mean_ram_gb_sampled": 9.335482978723354, "peak_gpu_used_mib": 18546.0, "mean_gpu_util_pct": 28.95744680851064}

@@ -1,0 +1,25 @@
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Logdir logdir\smoke_video
+Create envs.
+Simulate agent.
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+Evaluating the policy...
+[0] episode/eval_score 2.0 / episode/eval_length 190.0
+[264] train/opt/updates 0.0 / fps/fps 0.0
+[736] episode/score 1.0 / episode/length 184.0
+[1264] train/action_entropy 1.4 / train/action_max 1.0 / train/action_mean 0.2 / train/action_min 0.0 / train/action_std 0.4 / train/adv -0.0 / train/adv_std 0.0 / train/con 0.5 / train/dyn_entropy 84.0 / train/loss/con 0.7 / train/loss/dyn 10.1 / train/loss/image 2297.9 / train/loss/policy -0.0 / train/loss/rep 10.1 / train/loss/repval 11.1 / train/loss/rew 5.5 / train/loss/value 0.7 / train/opt/loss 2319.3 / train/rep_entropy 83.6 / train/ret 0.0 / train/ret_005 0.0 / train/ret_095 0.0 / train/ret_replay_max 0.8 / train/ret_replay_mean 0.1 / train/ret_replay_min 0.0 / train/ret_replay_std 0.2 / train/rew 0.0 / train/slow_value_replay_max 0.0 / train/slow_value_replay_mean 0.0 / train/slow_value_replay_min 0.0 / train/slow_value_replay_std 0.0 / train/slowval 0.0 / train/tar 0.0 / train/val 0.0 / train/value_replay_max 0.0 / train/value_replay_mean 0.0 / train/value_replay_min 0.0 / train/value_replay_std 0.0 / train/weight 0.1 / train/opt/nonfinite_grads 0.0 / train/opt/grad_overflow 0.0 / train/opt/nonfinite_tensors_total 0.0 / train/opt/nonfinite_streak 0.0 / train/opt/updates_skipped 0.0 / train/opt/lr 0.0 / train/opt/updates 32.0 / fps/fps 23.5
+[1584] episode/score 2.0 / episode/length 212.0

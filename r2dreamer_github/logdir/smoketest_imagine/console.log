@@ -1,0 +1,36 @@
+Logdir logdir\smoketest_imagine
+Create envs.
+Simulate agent.
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+Evaluating the policy...
+[0] episode/eval_score 2.0 / episode/eval_length 190.0
+[264] train/opt/updates 0.0 / time/wall_min 0.1 / time/train_min 0.0 / time/eval_min 0.1 / time/checkpoint_min 0.0 / sys/ram_gb 3.0 / sys/ram_peak_sampled_gb 3.0 / sys/vram_alloc_gb 11.3 / sys/vram_reserved_gb 11.5 / sys/vram_peak_alloc_gb 11.3 / sys/vram_peak_reserved_gb 11.5 / fps/fps 0.0
+[684] episode/score 1.0 / episode/length 171.0
+[1788] episode/score 4.0 / episode/length 276.0
+[2568] episode/score 2.0 / episode/length 195.0
+[2764] train/action_entropy 1.4 / train/action_max 1.0 / train/action_mean 0.2 / train/action_min 0.0 / train/action_std 0.4 / train/adv 0.0 / train/adv_std 0.0 / train/con 0.6 / train/dyn_entropy 84.7 / train/loss/con 0.6 / train/loss/dyn 9.5 / train/loss/image 2134.4 / train/loss/policy -0.0 / train/loss/rep 9.5 / train/loss/repval 11.0 / train/loss/rew 5.5 / train/loss/value 1.0 / train/opt/loss 2155.3 / train/rep_entropy 83.1 / train/ret 0.0 / train/ret_005 0.0 / train/ret_095 0.0 / train/ret_replay_max 1.0 / train/ret_replay_mean 0.1 / train/ret_replay_min 0.0 / train/ret_replay_std 0.2 / train/rew 0.0 / train/slow_value_replay_max 0.0 / train/slow_value_replay_mean 0.0 / train/slow_value_replay_min 0.0 / train/slow_value_replay_std 0.0 / train/slowval 0.0 / train/tar 0.0 / train/val 0.0 / train/value_replay_max 0.0 / train/value_replay_mean 0.0 / train/value_replay_min 0.0 / train/value_replay_std 0.0 / train/weight 0.1 / train/opt/nonfinite_grads 0.0 / train/opt/grad_overflow 0.0 / train/opt/nonfinite_tensors_total 0.0 / train/opt/nonfinite_streak 0.0 / train/opt/updates_skipped 0.0 / train/opt/lr 0.0 / train/opt/updates 79.0 / time/wall_min 1.0 / time/train_min 0.9 / time/eval_min 0.1 / time/checkpoint_min 0.0 / sys/ram_gb 3.5 / sys/ram_peak_sampled_gb 3.5 / sys/vram_alloc_gb 11.5 / sys/vram_reserved_gb 16.5 / sys/vram_peak_alloc_gb 15.6 / sys/vram_peak_reserved_gb 16.5 / fps/fps 45.5
+[3380] episode/score 2.0 / episode/length 203.0
+[4244] episode/score 2.0 / episode/length 216.0
+[4768] episode/score 0.0 / episode/length 131.0
+[5264] train/action_entropy 1.4 / train/action_max 1.0 / train/action_mean 0.2 / train/action_min 0.0 / train/action_std 0.4 / train/adv 0.0 / train/adv_std 0.0 / train/con 0.9 / train/dyn_entropy 85.8 / train/loss/con 0.2 / train/loss/dyn 11.8 / train/loss/image 1185.0 / train/loss/policy 0.0 / train/loss/rep 11.8 / train/loss/repval 10.7 / train/loss/rew 5.4 / train/loss/value 5.1 / train/opt/loss 1211.8 / train/rep_entropy 73.8 / train/ret 0.0 / train/ret_005 0.0 / train/ret_095 0.0 / train/ret_replay_max 1.2 / train/ret_replay_mean 0.2 / train/ret_replay_min 0.0 / train/ret_replay_std 0.3 / train/rew 0.0 / train/slow_value_replay_max 0.0 / train/slow_value_replay_mean 0.0 / train/slow_value_replay_min 0.0 / train/slow_value_replay_std 0.0 / train/slowval 0.0 / train/tar 0.0 / train/val 0.0 / train/value_replay_max 0.0 / train/value_replay_mean 0.0 / train/value_replay_min 0.0 / train/value_replay_std 0.0 / train/weight 0.5 / train/opt/nonfinite_grads 0.0 / train/opt/grad_overflow 0.0 / train/opt/nonfinite_tensors_total 0.0 / train/opt/nonfinite_streak 0.0 / train/opt/updates_skipped 0.0 / train/opt/lr 0.0 / train/opt/updates 157.0 / time/wall_min 1.9 / time/train_min 1.9 / time/eval_min 0.1 / time/checkpoint_min 0.0 / sys/ram_gb 3.6 / sys/ram_peak_sampled_gb 3.6 / sys/vram_alloc_gb 11.5 / sys/vram_reserved_gb 16.5 / sys/vram_peak_alloc_gb 15.6 / sys/vram_peak_reserved_gb 16.5 / fps/fps 44.2
+[5524] episode/score 2.0 / episode/length 189.0
+[6668] episode/score 3.0 / episode/length 286.0
+[7764] train/action_entropy 1.4 / train/action_max 1.0 / train/action_mean 0.2 / train/action_min 0.0 / train/action_std 0.4 / train/adv 0.0 / train/adv_std 0.0 / train/con 1.0 / train/dyn_entropy 81.9 / train/loss/con 0.0 / train/loss/dyn 11.8 / train/loss/image 512.4 / train/loss/policy 0.0 / train/loss/rep 11.8 / train/loss/repval 10.0 / train/loss/rew 5.0 / train/loss/value 8.3 / train/opt/loss 541.7 / train/rep_entropy 64.4 / train/ret 0.0 / train/ret_005 0.0 / train/ret_095 0.0 / train/ret_replay_max 1.2 / train/ret_replay_mean 0.2 / train/ret_replay_min 0.0 / train/ret_replay_std 0.3 / train/rew 0.0 / train/slow_value_replay_max 0.0 / train/slow_value_replay_mean 0.0 / train/slow_value_replay_min 0.0 / train/slow_value_replay_std 0.0 / train/slowval 0.0 / train/tar 0.0 / train/val 0.0 / train/value_replay_max 0.0 / train/value_replay_mean 0.0 / train/value_replay_min 0.0 / train/value_replay_std 0.0 / train/weight 0.8 / train/opt/nonfinite_grads 0.0 / train/opt/grad_overflow 0.0 / train/opt/nonfinite_tensors_total 0.0 / train/opt/nonfinite_streak 0.0 / train/opt/updates_skipped 0.0 / train/opt/lr 0.0 / train/opt/updates 235.0 / time/wall_min 2.8 / time/train_min 2.7 / time/eval_min 0.1 / time/checkpoint_min 0.0 / sys/ram_gb 3.6 / sys/ram_peak_sampled_gb 3.6 / sys/vram_alloc_gb 11.5 / sys/vram_reserved_gb 16.5 / sys/vram_peak_alloc_gb 15.6 / sys/vram_peak_reserved_gb 16.5 / fps/fps 50.5
+[7896] episode/score 4.0 / episode/length 307.0
+[8504] episode/score 1.0 / episode/length 152.0
+[9064] episode/score 0.0 / episode/length 140.0
+[9896] episode/score 2.0 / episode/length 208.0
+Saving checkpoint at step 10000 to logdir\smoketest_imagine\checkpoint.pt ...
+Checkpoint saved.
+Resources: {"step": 10000, "updates": 305, "time/wall_min": 3.625094695885976, "time/train_min": 3.5432947158813475, "time/eval_min": 0.07946678002675374, "time/checkpoint_min": 0.0023331999778747558, "sys/ram_gb": 3.822792704, "sys/ram_peak_sampled_gb": 3.822792704, "sys/vram_alloc_gb": 11.500069376, "sys/vram_reserved_gb": 16.529752064, "sys/vram_peak_alloc_gb": 15.579331584, "sys/vram_peak_reserved_gb": 16.529752064}

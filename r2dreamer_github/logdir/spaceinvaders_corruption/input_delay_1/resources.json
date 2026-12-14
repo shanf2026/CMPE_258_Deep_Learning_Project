@@ -1,0 +1,14 @@
+{
+  "step": 410000,
+  "updates": 12805,
+  "time/wall_min": 118.52511888742447,
+  "time/train_min": 117.06377267837524,
+  "time/eval_min": 1.2702160120010375,
+  "time/checkpoint_min": 0.19113019704818726,
+  "sys/ram_gb": 15.361552384,
+  "sys/ram_peak_sampled_gb": 15.361552384,
+  "sys/vram_alloc_gb": 11.511611392,
+  "sys/vram_reserved_gb": 16.527654912,
+  "sys/vram_peak_alloc_gb": 15.583698432,
+  "sys/vram_peak_reserved_gb": 16.527654912
+}

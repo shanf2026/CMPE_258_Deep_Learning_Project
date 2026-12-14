@@ -1,0 +1,534 @@
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d0] baseline: score 7.8 (episodes [9.0, 17.0, 3.0, 11.0, 6.0, 6.0, 4.0, 8.0, 6.0, 8.0]), mean length 5688, 3.1 min
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d0] frame_drop_0.1: score 6.6 (episodes [4.0, 9.0, 8.0, 7.0, 5.0, 8.0, 12.0, 4.0, 8.0, 1.0]), mean length 8942, 3.1 min
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d0] input_delay_1: score 2.5 (episodes [2.0, 3.0, 2.0, 3.0, 2.0, 2.0, 3.0, 2.0, 3.0, 3.0]), mean length 8250, 3.0 min
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d0] frame_drop_0.1_input_delay_1: score 3.3 (episodes [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 3.0, 4.0, 4.0]), mean length 21697, 3.0 min
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.1_d0] baseline: score 6.4 (episodes [4.0, 7.0, 6.0, 15.0, 6.0, 5.0, 1.0, 8.0, 7.0, 5.0]), mean length 16351, 3.1 min, dropped 0.102 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.1_d0] frame_drop_0.1: score 8.2 (episodes [7.0, 6.0, 12.0, 5.0, 12.0, 2.0, 10.0, 13.0, 6.0, 9.0]), mean length 9299, 3.2 min, dropped 0.101 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.1_d0] input_delay_1: score 3.1 (episodes [4.0, 3.0, 3.0, 2.0, 2.0, 2.0, 3.0, 2.0, 3.0, 7.0]), mean length 10950, 3.3 min, dropped 0.100 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.1_d0] frame_drop_0.1_input_delay_1: score 3.2 (episodes [2.0, 4.0, 4.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 3.0]), mean length 21762, 3.2 min, dropped 0.100 of frames
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.25_d0] baseline: score 5.7 (episodes [4.0, 7.0, 1.0, 7.0, 5.0, 2.0, 1.0, 2.0, 10.0, 18.0]), mean length 11130, 3.1 min, dropped 0.251 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.25_d0] frame_drop_0.1: score 7.9 (episodes [11.0, 7.0, 7.0, 5.0, 9.0, 5.0, 6.0, 9.0, 12.0, 8.0]), mean length 11627, 3.1 min, dropped 0.252 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.25_d0] input_delay_1: score 4.5 (episodes [2.0, 3.0, 3.0, 3.0, 3.0, 2.0, 8.0, 9.0, 10.0, 2.0]), mean length 13628, 3.1 min, dropped 0.252 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.25_d0] frame_drop_0.1_input_delay_1: score 3.1 (episodes [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 3.0, 3.0]), mean length 24349, 3.2 min, dropped 0.250 of frames
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.5_d0] baseline: score 6.6 (episodes [5.0, 14.0, 6.0, 5.0, 7.0, 2.0, 0.0, 1.0, 12.0, 14.0]), mean length 13884, 3.3 min, dropped 0.500 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.5_d0] frame_drop_0.1: score 6.3 (episodes [7.0, 5.0, 1.0, 7.0, 6.0, 5.0, 8.0, 9.0, 6.0, 9.0]), mean length 3162, 3.3 min, dropped 0.501 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.5_d0] input_delay_1: score 2.9 (episodes [2.0, 3.0, 2.0, 6.0, 2.0, 2.0, 3.0, 3.0, 4.0, 2.0]), mean length 2917, 3.2 min, dropped 0.499 of frames
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0.5_d0] frame_drop_0.1_input_delay_1: score 3.0 (episodes [3.0, 2.0, 3.0, 3.0, 3.0, 3.0, 2.0, 3.0, 5.0, 3.0]), mean length 24385, 3.0 min, dropped 0.500 of frames
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d1] baseline: score 3.8 (episodes [3.0, 4.0, 1.0, 4.0, 1.0, 1.0, 3.0, 6.0, 7.0, 8.0]), mean length 13727, 3.0 min, mean delay 1.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d1] frame_drop_0.1: score 3.5 (episodes [1.0, 8.0, 2.0, 7.0, 5.0, 0.0, 6.0, 2.0, 1.0, 3.0]), mean length 3205, 3.0 min, mean delay 1.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d1] input_delay_1: score 2.7 (episodes [2.0, 3.0, 2.0, 2.0, 5.0, 2.0, 3.0, 2.0, 3.0, 3.0]), mean length 5582, 3.0 min, mean delay 1.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d1] frame_drop_0.1_input_delay_1: score 3.0 (episodes [2.0, 4.0, 3.0, 2.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0]), mean length 21667, 2.9 min, mean delay 1.00
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d2] baseline: score 5.0 (episodes [4.0, 1.0, 5.0, 11.0, 5.0, 3.0, 4.0, 5.0, 9.0, 3.0]), mean length 21651, 4.5 min, mean delay 2.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d2] frame_drop_0.1: score 3.3 (episodes [7.0, 2.0, 1.0, 1.0, 13.0, 4.0, 0.0, 2.0, 3.0, 0.0]), mean length 3120, 4.9 min, mean delay 2.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d2] input_delay_1: score 3.4 (episodes [4.0, 4.0, 2.0, 2.0, 2.0, 3.0, 6.0, 5.0, 4.0, 2.0]), mean length 278, 0.1 min, mean delay 2.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d2] frame_drop_0.1_input_delay_1: score 3.2 (episodes [3.0, 4.0, 2.0, 2.0, 3.0, 3.0, 3.0, 5.0, 3.0, 4.0]), mean length 18986, 4.6 min, mean delay 2.00
+[fd0_d0] already done, skipping.
+[fd0.1_d0] already done, skipping.
+[fd0.25_d0] already done, skipping.
+[fd0.5_d0] already done, skipping.
+[fd0_d1] already done, skipping.
+[fd0_d2] already done, skipping.
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.11.2+ecc1138)
+[Powered by Stella]
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d4] baseline: score 1.1 (episodes [0.0, 1.0, 0.0, 3.0, 2.0, 2.0, 0.0, 2.0, 1.0, 0.0]), mean length 24498, 3.6 min, mean delay 4.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d4] frame_drop_0.1: score 1.9 (episodes [4.0, 2.0, 2.0, 3.0, 0.0, 0.0, 0.0, 1.0, 4.0, 3.0]), mean length 5829, 3.3 min, mean delay 4.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d4] input_delay_1: score 3.0 (episodes [2.0, 2.0, 2.0, 3.0, 3.0, 9.0, 3.0, 2.0, 2.0, 2.0]), mean length 2994, 3.2 min, mean delay 4.00
+Encoder CNN shapes: {'image': (64, 64, 3)}
+Encoder MLP shapes: {}
+Decoder CNN shapes: {'image': (64, 64, 3)}
+Decoder MLP shapes: {}
+     5,979,136: rssm
+       788,996: actor
+       853,503: value
+       721,407: reward
+       656,129: cont
+       220,416: encoder
+     1,272,003: decoder
+Optimizer has: 10491590 parameters.
+[fd0_d4] frame_drop_0.1_input_delay_1: score 2.9 (episodes [3.0, 3.0, 3.0, 3.0, 3.0, 2.0, 3.0, 3.0, 3.0, 3.0]), mean length 24327, 3.4 min, mean delay 4.00
+Total evaluation time: 14.4 min
+### Mean score (± std. error over episodes)
+
+| case | baseline | frame_drop_0.1 | input_delay_1 | frame_drop_0.1_input_delay_1 |
+|---|---|---|---|---|
+| frame_drop 0, input_delay 0 | 7.8 ± 1.3 | 6.6 ± 1.0 | 2.5 ± 0.2 | 3.3 ± 0.2 |
+| frame_drop 0.1, input_delay 0 | 6.4 ± 1.1 | 8.2 ± 1.1 | 3.1 ± 0.5 | 3.2 ± 0.2 |
+| frame_drop 0.25, input_delay 0 | 5.7 ± 1.7 | 7.9 ± 0.8 | 4.5 ± 1.0 | 3.1 ± 0.1 |
+| frame_drop 0.5, input_delay 0 | 6.6 ± 1.6 | 6.3 ± 0.7 | 2.9 ± 0.4 | 3.0 ± 0.3 |
+| frame_drop 0, input_delay 1 | 3.8 ± 0.8 | 3.5 ± 0.9 | 2.7 ± 0.3 | 3.0 ± 0.2 |
+| frame_drop 0, input_delay 2 | 5.0 ± 0.9 | 3.3 ± 1.3 | 3.4 ± 0.5 | 3.2 ± 0.3 |
+| frame_drop 0, input_delay 4 | 1.1 ± 0.3 | 1.9 ± 0.5 | 3.0 ± 0.7 | 2.9 ± 0.1 |
+
+### Episodes that hit the time limit (stalled) / mean episode length
+
+| case | baseline | frame_drop_0.1 | input_delay_1 | frame_drop_0.1_input_delay_1 |
+|---|---|---|---|---|
+| frame_drop 0, input_delay 0 | 2/10 / 5688 | 3/10 / 8942 | 3/10 / 8250 | 8/10 / 21697 |
+| frame_drop 0.1, input_delay 0 | 6/10 / 16351 | 3/10 / 9299 | 4/10 / 10950 | 8/10 / 21762 |
+| frame_drop 0.25, input_delay 0 | 4/10 / 11130 | 4/10 / 11627 | 5/10 / 13628 | 9/10 / 24349 |
+| frame_drop 0.5, input_delay 0 | 5/10 / 13884 | 1/10 / 3162 | 1/10 / 2917 | 9/10 / 24385 |
+| frame_drop 0, input_delay 1 | 5/10 / 13727 | 1/10 / 3205 | 2/10 / 5582 | 8/10 / 21667 |
+| frame_drop 0, input_delay 2 | 8/10 / 21651 | 1/10 / 3120 | 0/10 / 278 | 7/10 / 18986 |
+| frame_drop 0, input_delay 4 | 9/10 / 24498 | 2/10 / 5829 | 1/10 / 2994 | 9/10 / 24327 |

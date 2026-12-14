@@ -1,0 +1,17 @@
+[baseline] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=5e4 trainer.checkpoint_every=5e4 trainer.video_save=True trainer.train_video_every=2.5e4 trainer.recon_video_log=True env.task=atari_space_invaders logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/spaceinvaders_corruption/baseline
+[baseline] exited with 0 after 204.3 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline | 204.3 | 200.8 | 2.1 | 0.3 | 16.53 | 16.57 | 10.12 | 6.49 | 20 | 325.5 | 367.0 | 257.0 |
+[frame_drop_0.1] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=5e4 trainer.checkpoint_every=5e4 trainer.video_save=True trainer.train_video_every=2.5e4 trainer.recon_video_log=True env.task=atari_space_invaders env.corruption.frame_drop_prob=0.1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/spaceinvaders_corruption/frame_drop_0.1
+[frame_drop_0.1] exited with 0 after 121.9 min
+[input_delay_1] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=5e4 trainer.checkpoint_every=5e4 trainer.video_save=True trainer.train_video_every=2.5e4 trainer.recon_video_log=True env.task=atari_space_invaders env.corruption.input_delay=1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/spaceinvaders_corruption/input_delay_1
+[input_delay_1] exited with 0 after 119.8 min
+[frame_drop_0.1_input_delay_1] starting: train.py env=atari100k model.rep_loss=dreamer model.compile=False seed=0 env.corruption.eval=True env.eval_episode_num=10 trainer.eval_every=5e4 trainer.checkpoint_every=5e4 trainer.video_save=True trainer.train_video_every=2.5e4 trainer.recon_video_log=True env.task=atari_space_invaders env.corruption.frame_drop_prob=0.1 env.corruption.input_delay=1 logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/spaceinvaders_corruption/frame_drop_0.1_input_delay_1
+[frame_drop_0.1_input_delay_1] exited with 0 after 119.2 min
+| run | wall (min) | train (min) | eval (min) | ckpt (min) | VRAM peak reserved (GB) | GPU used over idle, peak (GB) | RAM peak (GB) | RAM mean (GB) | GPU util mean (%) | final eval score | best eval | last-10 train score |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline | 204.3 | 200.8 | 2.1 | 0.3 | 16.53 | 16.57 | 10.12 | 6.49 | 20 | 325.5 | 367.0 | 257.0 |
+| frame_drop_0.1 | 121.9 | 119.1 | 1.4 | 0.2 | 16.53 | 16.25 | 13.15 | 10.21 | 30 | 497.0 | 497.0 | 400.5 |
+| input_delay_1 | 119.8 | 117.1 | 1.3 | 0.2 | 16.53 | 15.93 | 15.61 | 11.17 | 30 | 339.0 | 378.0 | 338.5 |
+| frame_drop_0.1_input_delay_1 | 119.2 | 116.7 | 1.3 | 0.2 | 16.53 | 15.82 | 15.90 | 11.43 | 30 | 314.0 | 385.5 | 386.0 |

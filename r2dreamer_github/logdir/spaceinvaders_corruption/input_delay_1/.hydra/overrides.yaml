@@ -1,0 +1,14 @@
+- env=atari100k
+- model.rep_loss=dreamer
+- model.compile=False
+- seed=0
+- env.corruption.eval=True
+- env.eval_episode_num=10
+- trainer.eval_every=5e4
+- trainer.checkpoint_every=5e4
+- trainer.video_save=True
+- trainer.train_video_every=2.5e4
+- trainer.recon_video_log=True
+- env.task=atari_space_invaders
+- env.corruption.input_delay=1
+- logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/spaceinvaders_corruption/input_delay_1

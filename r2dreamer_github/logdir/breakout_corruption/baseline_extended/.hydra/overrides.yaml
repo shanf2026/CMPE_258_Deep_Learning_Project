@@ -1,0 +1,15 @@
+- env=atari100k
+- env.task=atari_breakout
+- model.rep_loss=dreamer
+- model.compile=False
+- seed=0
+- env.corruption.eval=True
+- env.eval_episode_num=10
+- trainer.eval_every=5e4
+- trainer.checkpoint_every=5e4
+- trainer.video_save=True
+- trainer.train_video_every=2.5e4
+- trainer.recon_video_log=True
+- env.steps=8.2e5
+- resume=logdir/breakout_corruption/baseline
+- logdir=logdir/breakout_corruption/baseline_extended

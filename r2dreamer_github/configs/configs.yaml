@@ -1,0 +1,53 @@
+defaults:
+  - env: dmc_vision
+  - model: size12M
+  # Disable Hydra's Python logging-to-file (train.log)
+  - override hydra/job_logging: disabled
+  - _self_
+
+logdir: logdir/${now:%Y-%m-%d}/${now:%H-%M-%S}
+seed: 0
+# Resume training: False | True (from <logdir>/checkpoint.pt) | path to a checkpoint or logdir.
+# When resuming, pass the same logdir and config overrides as the original run.
+resume: False
+deterministic_run: False
+device: 'cuda:0'
+
+hydra:
+  run:
+    dir: ${logdir}
+
+batch_size: 16
+batch_length: 64
+
+buffer:
+  batch_size: ${batch_size}
+  batch_length: ${batch_length}
+  max_size: 5e5
+  device: ${device}
+  storage_device: ${device}
+  online: True
+  update_latents: False
+
+trainer:
+  steps: ${env.steps}
+  pretrain: 0
+  eval_every: 1e4
+  eval_episode_num: ${env.eval_episode_num}
+  batch_size: ${batch_size}
+  batch_length: ${batch_length}
+  train_ratio: ${env.train_ratio}
+  video_pred_log: False  # open-loop prediction videos (5 context frames, rest imagined); rep_loss=dreamer only
+  recon_video_log: False  # full-sequence posterior reconstruction videos (truth/recon/error); rep_loss=dreamer only
+  recon_imagine_video_log: False  # train_recon + imagination rollout appended (train_recon_imagine); rep_loss=dreamer only
+  recon_imagine_steps: 15  # imagined steps appended to train_recon_imagine (15 = model.imag_horizon used for actor-critic)
+  train_video_log: True  # training episode videos of env 0
+  train_video_every: 0  # env steps between training videos; 0 = every episode
+  video_save: False  # also write every logged video as mp4 to <logdir>/videos/<name>/<step>.mp4
+  video_fps: 16
+  video_native_resolution: True  # train/eval episode videos at the env's native resolution (210x160 for Atari)
+  video_corruption_overlay: True  # mark dropped frames (red border) and input delay (yellow ticks) in episode videos
+  checkpoint_every: 5e4  # env steps between full checkpoints (<logdir>/checkpoint.pt, overwritten); 0 = only at end/interrupt
+  params_hist_log: False
+  update_log_every: 5e3
+  action_repeat: ${env.action_repeat}

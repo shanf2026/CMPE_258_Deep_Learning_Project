@@ -1,0 +1,9 @@
+- env=atari100k
+- env.task=atari_breakout
+- model.rep_loss=dreamer
+- model.compile=False
+- env.steps=1e4
+- env.eval_episode_num=2
+- trainer.eval_every=5e3
+- trainer.update_log_every=1e3
+- logdir=./logdir/smoke_dreamer_breakout

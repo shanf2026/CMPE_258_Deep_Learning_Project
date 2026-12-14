@@ -1,0 +1,37 @@
+task: atari_alien
+steps: 4.1e5
+env_num: 1
+eval_episode_num: 100
+action_repeat: 4
+train_ratio: 128
+time_limit: 108000
+
+seed: ${seed}
+device: ${device}
+
+size: [64, 64]
+encoder:
+  mlp_keys: '$^'
+  cnn_keys: 'image'
+decoder:
+  mlp_keys: '$^'
+  cnn_keys: 'image'
+
+gray: False
+noops: 30
+lives: unused
+sticky: False
+actions: needed
+pooling: 2
+aggregate: max
+resize: pillow
+autostart: False
+clip_reward: False
+
+# Environment corruptions (all off by default).
+corruption:
+  input_delay: 0          # agent steps (x action_repeat frames) between issuing and executing an action
+  input_delay_jitter: 0   # extra random delay: each step's delay ~ U{input_delay, ..., input_delay + jitter}
+  frame_drop_prob: 0.0    # per-step probability that the new frame is dropped
+  frame_drop_mode: repeat # repeat: show the last frame that arrived | black: show a black frame
+  eval: True              # also corrupt the evaluation environments

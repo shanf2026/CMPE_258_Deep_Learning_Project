@@ -1,0 +1,14 @@
+- env=atari100k
+- env.task=atari_breakout
+- model.rep_loss=dreamer
+- model.compile=False
+- seed=0
+- env.steps=1e4
+- env.eval_episode_num=1
+- trainer.eval_every=1e9
+- trainer.checkpoint_every=0
+- trainer.update_log_every=2500
+- trainer.video_save=True
+- trainer.recon_video_log=True
+- trainer.recon_imagine_video_log=True
+- logdir=logdir/smoketest_imagine

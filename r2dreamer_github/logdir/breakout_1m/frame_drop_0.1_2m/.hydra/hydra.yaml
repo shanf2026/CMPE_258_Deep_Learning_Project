@@ -1,0 +1,160 @@
+hydra:
+  run:
+    dir: ${logdir}
+  sweep:
+    dir: multirun/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    subdir: ${hydra.job.num}
+  launcher:
+    _target_: hydra._internal.core_plugins.basic_launcher.BasicLauncher
+  sweeper:
+    _target_: hydra._internal.core_plugins.basic_sweeper.BasicSweeper
+    max_batch_size: null
+    params: null
+  help:
+    app_name: ${hydra.job.name}
+    header: '${hydra.help.app_name} is powered by Hydra.
+
+      '
+    footer: 'Powered by Hydra (https://hydra.cc)
+
+      Use --hydra-help to view Hydra specific help
+
+      '
+    template: '${hydra.help.header}
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (group=option)
+
+
+      $APP_CONFIG_GROUPS
+
+
+      == Config ==
+
+      Override anything in the config (foo.bar=value)
+
+
+      $CONFIG
+
+
+      ${hydra.help.footer}
+
+      '
+  hydra_help:
+    template: 'Hydra (${hydra.runtime.version})
+
+      See https://hydra.cc for more info.
+
+
+      == Flags ==
+
+      $FLAGS_HELP
+
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (For example, append hydra/job_logging=disabled
+      to command line)
+
+
+      $HYDRA_CONFIG_GROUPS
+
+
+      Use ''--cfg hydra'' to Show the Hydra config.
+
+      '
+    hydra_help: ???
+  hydra_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '[%(asctime)s][HYDRA] %(message)s'
+    handlers:
+      console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+    root:
+      level: INFO
+      handlers:
+      - console
+    loggers:
+      logging_example:
+        level: DEBUG
+    disable_existing_loggers: false
+  job_logging:
+    version: 1
+    root:
+      level: ERROR
+    disable_existing_loggers: true
+  env: {}
+  mode: RUN
+  searchpath: []
+  callbacks: {}
+  output_subdir: .hydra
+  overrides:
+    hydra:
+    - hydra.mode=RUN
+    task:
+    - env=atari100k
+    - model.rep_loss=dreamer
+    - model.compile=False
+    - seed=0
+    - env.corruption.eval=True
+    - env.eval_episode_num=10
+    - trainer.eval_every=2.5e5
+    - trainer.checkpoint_every=2.5e5
+    - trainer.video_save=True
+    - trainer.train_video_every=2.5e5
+    - trainer.recon_video_log=True
+    - env.task=atari_breakout
+    - env.steps=8e6
+    - env.train_ratio=64
+    - trainer.update_log_every=2e4
+    - trainer.recon_imagine_video_log=True
+    - env.corruption.frame_drop_prob=0.1
+    - logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/frame_drop_0.1_2m
+    - resume=True
+  job:
+    name: train
+    chdir: null
+    override_dirname: env.corruption.eval=True,env.corruption.frame_drop_prob=0.1,env.eval_episode_num=10,env.steps=8e6,env.task=atari_breakout,env.train_ratio=64,env=atari100k,logdir=D:/SJSU/CMPE_258/Project/claude_workspace2/r2dreamer/logdir/breakout_1m/frame_drop_0.1_2m,model.compile=False,model.rep_loss=dreamer,resume=True,seed=0,trainer.checkpoint_every=2.5e5,trainer.eval_every=2.5e5,trainer.recon_imagine_video_log=True,trainer.recon_video_log=True,trainer.train_video_every=2.5e5,trainer.update_log_every=2e4,trainer.video_save=True
+    id: ???
+    num: ???
+    config_name: configs
+    env_set: {}
+    env_copy: []
+    config:
+      override_dirname:
+        kv_sep: '='
+        item_sep: ','
+        exclude_keys: []
+  runtime:
+    version: 1.3.2
+    version_base: '1.3'
+    cwd: D:\SJSU\CMPE_258\Project\claude_workspace2\r2dreamer
+    config_sources:
+    - path: hydra.conf
+      schema: pkg
+      provider: hydra
+    - path: D:\SJSU\CMPE_258\Project\claude_workspace2\r2dreamer\configs
+      schema: file
+      provider: main
+    - path: ''
+      schema: structured
+      provider: schema
+    output_dir: D:\SJSU\CMPE_258\Project\claude_workspace2\r2dreamer\logdir\breakout_1m\frame_drop_0.1_2m
+    choices:
+      model: size12M
+      env: atari100k
+      hydra/env: default
+      hydra/callbacks: null
+      hydra/job_logging: disabled
+      hydra/hydra_logging: default
+      hydra/hydra_help: default
+      hydra/help: default
+      hydra/sweeper: basic
+      hydra/launcher: basic
+      hydra/output: default
+  verbose: false
