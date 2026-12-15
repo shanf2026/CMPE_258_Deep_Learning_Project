@@ -229,7 +229,7 @@ Inference is performed by the evaluation scripts: they load a saved `state_dict`
 
 ## Training and evaluating DreamerV3
 
-Run DreamerV3 commands from `r2dreamer_github`.
+Run DreamerV3 commands from `r2dreamer_github`. Because the checkpoints from our DreamerV3 run are too large to upload to GitHub, they are hosted on [Google Drive](https://drive.google.com/drive/folders/1FjTwmILnUCqJiV2Okh3q-aMJh3qZdmug?usp=sharing).
 
 ### Single training run
 
